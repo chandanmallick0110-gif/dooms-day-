@@ -1,0 +1,6 @@
+{
+  "name": "DOOMSDAY — Multiverse Control Center",
+  "description": "An original cinematic sci-fi multiverse intelligence and emergency command interface for monitoring reality convergence, running incursion simulations, and executing containment protocols.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
